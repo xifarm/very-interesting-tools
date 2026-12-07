@@ -164,12 +164,12 @@ The prompt builder produces text for another model, so review the prompt before 
 
 The following six submitted AI entries could not be verified through public pages at the review date using HTTPS and search. Their capabilities are therefore unverified here, and no feature claims are made about them.
 
-- `https://aisonga.com/`
-- `https://anysonggen.com/`
-- `https://anysongmaker.com/`
-- `https://jazu.ai/`
-- `https://songu.ai/`
-- `https://videoy.ai/`
+- [aisonga.com](https://aisonga.com/)
+- [anysonggen.com](https://anysonggen.com/)
+- [anysongmaker.com](https://anysongmaker.com/)
+- [jazu.ai](https://jazu.ai/)
+- [songu.ai](https://songu.ai/)
+- [videoy.ai](https://videoy.ai/)
 
 If you are auditioning any AI generation service, keep the first trial small and use material you created yourself. A short prompt might be: “Create a 20-second instrumental study in a relaxed, mid-tempo feel, using original percussion and a warm keyboard texture. No lyrics, no named artists, and leave room for a spoken introduction.” Listen for an unobtrusive intro, an even volume under speech, and an ending you can trim cleanly.
 
@@ -177,16 +177,14 @@ Before spending time on a longer project, look for one successful download and c
 
 ## Social growth pages
 
-The following six reviewed public sites surfaced paid social growth packages. This describes what appeared on the public pages reviewed. No transactions were made, and this review does not establish how any service operates or who owns it. The landing page at `igfollowertracker.co` presented engagement packages. If you came looking for a record of account growth, start with the analytics for an account you manage.
+The following six reviewed public sites surfaced paid social growth packages. This describes what appeared on the public pages reviewed. No transactions were made, and this review does not establish how any service operates or who owns it. The landing page at [igfollowertracker.co](https://igfollowertracker.co/) presented engagement packages. If you came looking for a record of account growth, start with the analytics for an account you manage.
 
-```text
-igfollowertracker.co
-insmaifensi.com
-inszhangfeng.com
-inszhangfensi.com
-zfengsi.com
-www.recentfollow.co
-```
+- [igfollowertracker.co](https://igfollowertracker.co/)
+- [insmaifensi.com](https://insmaifensi.com/)
+- [inszhangfeng.com](https://inszhangfeng.com/)
+- [inszhangfensi.com](https://inszhangfensi.com/)
+- [zfengsi.com](https://zfengsi.com/)
+- [www.recentfollow.co](https://www.recentfollow.co/)
 
 For context on platform risks, Meta’s public post, [“Taking Action Against Fake Engagement and Ad Scams”](https://about.fb.com/news/2020/10/taking-action-against-fake-engagement-and-ad-scams/), describes enforcement and action against fake engagement and related scams. Read the policy information directly when deciding what is appropriate for your account. A public package listing is not evidence of approval, safety, or a result.
 
